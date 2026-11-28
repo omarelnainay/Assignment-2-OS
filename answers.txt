@@ -1,0 +1,18 @@
+Ex1: The fork() system call creates a new process called the child process. The original process is called the parent process.
+the getpid() function returns the PID of the currently executing process.
+Ex2: the & operator runs a command in the background without blocking the terminal.
+the command sleep 300 & starts a process that waits for 300 seconds.
+the jobs command lists background jobs associated with the current shell.
+Ex3: ps command displays info about running processes.
+command ps aux | grep sleep searches for processes containing the word sleep.
+The kill command sends a signal to a process. Using kill PID normally requests its termination.
+Ex4: command kill -STOP PID sends the STOP signal to suspend a process.
+command kill -CONT PID sends the CONT signal to resume a suspended process.
+A suspended process is not terminated
+Ex5L the linker combines object files and resolves references between functions and variables.
+file1.c defines the hello() functino, while file2.c declares and calls it.
+GCC compliles and links both source files into one executable program.
+when file1.c is modified and the program is recompiled, the executable contanis the updated implementation.
+Ex6: the loader prepares an executable program for execution.
+loader responsibilities: loading executable resources into memory, preparing memory space, arranging the required shared libaries, etc..
+the ldd command displays the shared libraries required by an executable.
